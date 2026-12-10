@@ -1,0 +1,501 @@
+
+/* RESET DAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7f3;
+    color: #0a0f0c;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* HEADER */
+header {
+    background: #14532d;
+    color: white;
+    padding: 17px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h2 {
+    font-size: 22px;
+}
+
+.logo span {
+    font-size: 12px;
+    color: #d9edbd;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+nav a {
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #facc15;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 25px;
+}
+
+/* BERANDA */
+.hero {
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(rgba(0,0,0,.58), rgba(0,0,0,.58)),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.label {
+    background: #eab308;
+    color: #222;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: #d9edbd;
+}
+
+.hero p {
+    font-size: 16px;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 22px;
+    background: #eab308;
+    color: #222;
+    padding: 12px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+/* STATISTIK */
+.statistik {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background: white;
+    padding: 30px 5%;
+    text-align: center;
+}
+
+.statistik h2 {
+    color: #14532d;
+}
+
+.statistik p {
+    color: #68756c;
+    font-size: 13px;
+}
+
+/* BAGIAN UMUM */
+.section {
+    padding: 65px 8%;
+}
+
+.judul {
+    text-align: center;
+    color: #14532d;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.subjudul {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #65756a;
+}
+
+.profil-box {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0001;
+}
+
+/* SEJARAH */
+.sejarah {
+    background: #eaf0e5;
+}
+
+.dua-kolom {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.dua-kolom img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.dua-kolom h3 {
+    color: #14532d;
+    margin-bottom: 12px;
+}
+
+.dua-kolom p {
+    margin-bottom: 12px;
+}
+
+.dua-kolom small {
+    display: block;
+    color: #735d25;
+    background: #fff3d2;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+/* PENDIRI */
+.pendiri-box {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    align-items: center;
+    gap: 35px;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px #0001;
+}
+
+.pendiri-box img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #e6eee3;
+}
+
+.pendiri-box h2 {
+    color: #14532d;
+    font-size: 29px;
+}
+
+.pendiri-box h4 {
+    color: #9a751e;
+    margin: 10px 0;
+}
+
+.pendiri-box p {
+    margin-bottom: 12px;
+}
+
+/* VISI MISI */
+.visi {
+    background: #14532d;
+}
+
+.visi .judul {
+    color: white;
+}
+
+.visi-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.visi-box {
+    background: #ffffff12;
+    color: white;
+    border: 1px solid #ffffff45;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.visi-box h2 {
+    color: #facc15;
+    margin-bottom: 15px;
+}
+
+.visi-box ul {
+    padding-left: 20px;
+}
+
+.visi-box li {
+    margin-bottom: 8px;
+}
+
+/* PRODUK */
+.produk {
+    background: #f5f7f3;
+}
+
+.produk-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.produk-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px #0001;
+    transition: transform .3s;
+}
+
+.produk-card:hover {
+    transform: translateY(-5px);
+}
+
+.produk-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.produk-card h3 {
+    color: #14532d;
+    padding: 12px 15px 0;
+}
+
+.produk-card p {
+    padding: 5px 15px 20px;
+    font-size: 13px;
+    color: #65756a;
+}
+
+/* POTENSI */
+.potensi-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.potensi-box {
+    background: white;
+    border: 1px solid #e0e8df;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.potensi-box h3 {
+    color: #14532d;
+    margin-bottom: 10px;
+}
+
+.potensi-box p {
+    font-size: 14px;
+}
+
+/* GALERI */
+.galeri {
+    background: #eaf0e5;
+}
+
+.galeri-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.galeri-container img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* PETA */
+.peta {
+    width: 100%;
+    height: 380px;
+    border: none;
+    border-radius: 12px;
+}
+
+/* BERITA */
+.berita-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.berita-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0001;
+}
+
+.berita-box h3 {
+    color: #14532d;
+    margin-bottom: 10px;
+}
+
+/* KONTAK */
+.kontak {
+    background: #14532d;
+    color: white;
+    text-align: center;
+}
+
+.kontak .judul {
+    color: white;
+}
+
+.sosial {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.sosial a {
+    background: #eab308;
+    color: #222;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.sosial a:hover {
+    background: white;
+}
+
+/* FOOTER */
+footer {
+    background: #102f22;
+    color: white;
+    text-align: center;
+    padding: 28px;
+}
+
+footer h3 {
+    color: #d9edbd;
+}
+
+/* RESPONSIVE HP DAN TABLET */
+@media(max-width: 1000px) {
+    nav {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+}
+
+@media(max-width: 750px) {
+    header {
+        position: sticky;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #14532d;
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .statistik {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .dua-kolom,
+    .pendiri-box,
+    .visi-container {
+        grid-template-columns: 1fr;
+    }
+
+    .produk-container,
+    .potensi-container,
+    .berita-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 480px) {
+    .produk-container,
+    .potensi-container,
+    .berita-container,
+    .galeri-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .judul {
+        font-size: 25px;
+    }
+
+    .pendiri-box {
+        padding: 18px;
+    }
+}
